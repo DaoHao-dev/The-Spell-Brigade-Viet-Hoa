@@ -1,0 +1,19 @@
+GÓI ĐĂNG GITHUB • puao
+
+1. Tạo kho The-Spell-Brigade-Vietnamese tại https://github.com/new
+   Nếu tạo kho mới, bỏ chọn tạo README tự động vì gói đã có sẵn README.md.
+
+2. Mở 01-Repository, chọn cả README.md và launcher.png rồi kéo hai tệp vào trang tải tệp của kho. Chọn Commit changes. Để hai tệp ngay ở thư mục gốc để ảnh hiện đúng. Nếu kho đã có README.md, hãy cập nhật nội dung của tệp đó và tải ảnh lên cùng cấp.
+
+3. Mở Releases và tạo bản phát hành.
+   Tag     v1.2.0
+   Title   The Spell Brigade | Vietnamese Localization v1.2.0 by puao
+   Sao chép nội dung trong 03-Release-notes.md vào ô mô tả.
+
+4. Kéo cả hai tệp trong 02-Release-assets vào ô đính kèm của bản phát hành. Đợi tải xong rồi chọn Publish release khi bạn sẵn sàng công bố.
+
+5. Kiểm tra README hiển thị hình và mục Releases có tệp EXE. Chia sẻ đường dẫn trang Releases với bạn bè.
+
+Chỉ dùng thư mục 01-Repository cho trang mã nguồn. Gói ZIP tổng hợp dùng để chuyển hoặc lưu trữ trên máy. Không kéo cả gói ZIP hoặc EXE vào trang Upload files của kho. Gói này không bao gồm mã nguồn, mod chỉnh hồ sơ hay dữ liệu cá nhân.
+
+Trước khi công khai, kiểm tra quyền phân phối hình ảnh, phông chữ và các thư viện đi kèm.
