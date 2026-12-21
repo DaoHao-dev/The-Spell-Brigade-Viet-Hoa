@@ -12,90 +12,85 @@
 
 Developed with ❤️ by **puao**
 
+[![Download the Windows installer](https://img.shields.io/badge/Download%20for%20Windows-v1.2.0-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DaoHao-dev/The-Spell-Brigade-Viet-Hoa/releases/download/v1.2.0/puao-Spell-Brigade-1.2.0.exe)
+
+**[Download installer (.exe)](https://github.com/DaoHao-dev/The-Spell-Brigade-Viet-Hoa/releases/download/v1.2.0/puao-Spell-Brigade-1.2.0.exe)** · 52.1 MiB · Windows x64
+
+[Release notes and files](https://github.com/DaoHao-dev/The-Spell-Brigade-Viet-Hoa/releases/tag/v1.2.0) · [SHA-256 checksum](https://github.com/DaoHao-dev/The-Spell-Brigade-Viet-Hoa/releases/download/v1.2.0/SHA256SUMS.txt)
+
+<img src="./01-Repository/launcher.png" alt="The Spell Brigade Vietnamese launcher by puao" width="780">
+
 </div>
 
 ---
 
 ## ✨ Features
 
-- 🇻🇳 2,000 translated localization entries
-- 🔤 Improved Vietnamese typography with Be Vietnam Pro
+- 🇻🇳 2,000 translated entries
+- 🔤 Be Vietnam Pro fonts for Vietnamese accents
 - 🎮 Automatic Steam game detection
-- ⚡ Easy installation
-- 🛠️ Built-in startup repair
-- 📦 Bundled dependencies
-- 🔄 Reinstallation and removal support
+- 🛠️ Built-in startup repair and diagnostics
+- 📦 BepInEx 6 IL2CPP included
+- 🔄 Reinstallation and removal from the launcher
 - 🎨 Custom sticker-style launcher
 
 ## 📥 Installation
 
-1. Download the latest installer from the Releases section.
-2. Close The Spell Brigade completely.
-3. Run the installer.
-4. Click "Cài Việt hóa" to install.
-5. Launch the game through Steam.
-6. Enjoy the Vietnamese localization!
+1. [Download the installer](https://github.com/DaoHao-dev/The-Spell-Brigade-Viet-Hoa/releases/download/v1.2.0/puao-Spell-Brigade-1.2.0.exe). If you use the release page, choose **puao-Spell-Brigade-1.2.0.exe** under **Assets**. The source code archives do not include the installer.
+2. Close The Spell Brigade completely and open the downloaded file.
+3. Check the detected game folder under **•••**. If needed, choose **Chọn thư mục** and select the folder containing `TheSpellBrigade.exe`.
+4. Click **Cài Việt hóa** to install the translation and fonts.
+5. Select **Chơi qua Steam** to start the game.
+
+If the text is still in another language, go to **Options → General → Language** and select **English**. The translation uses the English language slot.
 
 ## 🛠️ Troubleshooting
 
-If the game fails to launch:
+If the game stops during startup, close it and open the launcher. Choose **••• → Sửa khởi động** (Startup Repair), confirm the repair and restart the game through Steam.
 
-1. Close the game.
-2. Open the launcher.
-3. Select "Sửa khởi động" (Startup Repair).
-4. Restart the game through Steam.
+Startup Repair changes shared BepInEx settings and may affect other mods. The launcher saves replaced configuration files in a `puao-backup-*` folder inside the game directory.
 
 ## 💻 System Requirements
 
 | Component | Requirement |
-|------------|-------------|
-| Operating System | Windows 10 / 11 |
-| Architecture | 64-bit |
-| Game Platform | Steam |
-| Game | The Spell Brigade |
+| --- | --- |
+| Operating system | Windows 10 or 11, 64-bit |
+| Game | The Spell Brigade on Steam |
+| Tested game build | 27205166 |
 
 ## 🗑️ Uninstallation
 
-Open the launcher, click the three-dot menu,
-and select "Gỡ Việt hóa" (Uninstall Localization).
+Close the game. In the launcher, select **••• → Gỡ Việt hóa** (Uninstall Localization). This removes the translation and fonts. BepInEx and its settings remain installed.
 
 ## 📝 Changelog
 
 ### v1.2.0
-- Added startup repair functionality.
-- Improved compatibility across different computers.
-- Added automatic startup diagnostics.
-- Improved dependency management.
-- Fixed several installation issues.
+
+- Added startup diagnostics and repair.
+- Improved dependency loading and installation on different computers.
 
 ### v1.1.0
-- Added Vietnamese font support.
-- Improved text readability and spacing.
+
+- Added Vietnamese font support and improved spacing.
 - Introduced a redesigned launcher.
 
 ## 👤 Credits
 
-- Development: puao
-- Vietnamese Localization: puao
-- Typography: Be Vietnam Pro
-- Modding Framework: BepInEx
+- Development and Vietnamese localization by **puao**
+- Typography by [Be Vietnam Pro](https://github.com/google/fonts/tree/main/ofl/bevietnampro)
+- Mod loader by [BepInEx](https://github.com/BepInEx/BepInEx)
 
 ## ⚠️ Disclaimer
 
-This is an unofficial, community-created localization project.
-It is not affiliated with or endorsed by the game's developers
-or publishers.
+This is an independent community project. The game's developers and publishers have no affiliation with it and do not endorse it. All game assets and trademarks belong to their respective owners.
 
-All original game assets, trademarks, and intellectual property
-belong to their respective owners.
-
-The installer is currently unsigned.
+The Windows installer is unsigned. It contains no gameplay or save-editing mods.
 
 ## ⭐ Support
 
-If you enjoy this project, consider giving it a star!
+If you enjoy the translation, consider giving the project a star!
 
-Bug reports and feedback are always welcome through GitHub Issues.
+Please report issues through [GitHub Issues](https://github.com/DaoHao-dev/The-Spell-Brigade-Viet-Hoa/issues). Include the launcher version, game build and relevant error lines. Remove account identifiers and personal file paths before sharing logs.
 
 ---
 
